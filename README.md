@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Christian Will ✳</h1>
+  <h1>Christian Will ✷</h1>
   <p><strong>Desenvolvedor full stack</strong> · Aracaju, Sergipe</p>
   <p>
     <img alt="C#" src="https://img.shields.io/badge/C%23-6C3492?style=flat-square">
@@ -15,7 +15,7 @@
 
 ## Sobre mim
 
-Sou desenvolvedor full stack e estudante de Sistemas de Informação na Universidade Federal de Sergipe (UFS). Tenho experiência no desenvolvimento e na manutenção de sistemas para a rede estadual de educação de Sergipe. Também tenho experiência ensinando lógica de programação a crianças e pré-adolescentes com Scratch.
+Sou desenvolvedor full stack e estudante de Sistemas de Informação na Universidade Federal de Sergipe (UFS). Tenho experiência no desenvolvimento e na manutenção de sistemas para a rede estadual de educação de Sergipe. Também ensino lógica de programação a crianças e pré-adolescentes com Scratch.
 
 ## O que eu faço
 
