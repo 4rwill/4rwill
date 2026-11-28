@@ -22,7 +22,7 @@ Sou estudante de **Sistemas de Informação na UFS**. Minha experiência inclui 
 | :--- | :--- |
 | **Interfaces web** | TypeScript, React, Next.js, HTML, CSS e Tailwind CSS |
 | **Autenticação e dados** | Firebase Auth, Cloud Firestore e Supabase |
-| **Fundamentos e qualidade** | Orientação a objetos com Java e TypeScript, testes em Python e versionamento com Git |
+
 
 ## Projeto em destaque
 
