@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="290" viewBox="0 0 1000 290">
+  <title>Christian Will — Desenvolvedor full stack</title>
+  <defs>
+    <linearGradient id="paper" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#fbf5ff"/>
+      <stop offset="1" stop-color="#e7d3ff"/>
+    </linearGradient>
+    <pattern id="dot" width="13" height="13" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#5f3182" opacity=".23"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="998" height="288" rx="21" fill="url(#paper)" stroke="#c795eb" stroke-width="2"/>
+  <rect x="1" y="1" width="998" height="288" rx="21" fill="url(#dot)"/>
+  <rect x="36" y="35" width="928" height="221" rx="8" fill="#392747"/>
+  <rect x="30" y="29" width="928" height="221" rx="8" fill="#fffaff" stroke="#392747" stroke-width="2"/>
+  <path d="M30 65h928M718 65v185" fill="none" stroke="#392747" stroke-width="1.5"/>
+  <path d="M719 66h238v175q0 8-8 8H719Z" fill="#ead6ff"/>
+  <path d="M719 66h238v175q0 8-8 8H719Z" fill="url(#dot)"/>
+  <g fill="#8346b5"><circle cx="50" cy="47" r="3.2"/><circle cx="63" cy="47" r="3.2"/><circle cx="76" cy="47" r="3.2"/></g>
+  <g font-family="Consolas, Liberation Mono, monospace" font-weight="700" letter-spacing="2">
+    <text x="93" y="51" font-size="12" fill="#503564">4RWILL / GITHUB</text>
+    <text x="937" y="51" font-size="12" fill="#503564" text-anchor="end">ARACAJU, SE</text>
+    <text x="61" y="219" font-size="18" fill="#503564">DESENVOLVEDOR FULL STACK</text>
+  </g>
+  <text x="57" y="172" font-size="78" font-weight="800" letter-spacing="-4" font-family="Arial, Liberation Sans, sans-serif" fill="#21182c">Christian<tspan dx="17" font-style="italic" font-weight="700" font-family="Georgia, Liberation Serif, serif" fill="#823ac1">Will</tspan></text>
+  <g transform="translate(838 157)">
+    <circle r="63" fill="none" stroke="#a979cc" stroke-dasharray="2 5"/>
+    <circle r="49" fill="#f8efff" stroke="#b58bd4"/>
+    <path d="M-30 0h60M0-30v60M-21-21l42 42m0-42-42 42" fill="none" stroke="#823ac1" stroke-width="4" stroke-linecap="round"/>
+    <circle r="5" fill="#823ac1"/>
+  </g>
+</svg>
